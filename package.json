@@ -1,0 +1,21 @@
+{
+  "name": "tp-github-actions-01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gmariem169-dev/TP-GitHub-Actions-01.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gmariem169-dev/TP-GitHub-Actions-01/issues"
+  },
+  "homepage": "https://github.com/gmariem169-dev/TP-GitHub-Actions-01#readme",
+  "type": "module"
+}
