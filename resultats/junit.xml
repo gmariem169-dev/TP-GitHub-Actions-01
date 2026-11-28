@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="GET /health repond 200 avec status UP" time="0.043952" classname="test"/>
+	<testcase name="GET /salutation retourne le message attendu" time="0.017640" classname="test"/>
+	<testcase name="GET route inconnue retourne 404" time="0.006668" classname="test"/>
+	<testcase name="salue un prenom" time="0.003034" classname="test"/>
+	<testcase name="Smoke test - l'application demarre correctement" time="0.045909" classname="test"/>
+	<!-- tests 5 -->
+	<!-- suites 0 -->
+	<!-- pass 5 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 496.942285 -->
+</testsuites>
